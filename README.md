@@ -1,5 +1,5 @@
 
-**basic feedforward neural network** from scratch using **NumPy**
+## **Basic Feedforward Neural Network** from Ncratch using **NumPy**
 
 ##  Objective
 
